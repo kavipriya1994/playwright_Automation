@@ -1,0 +1,41 @@
+<testsuites id="" name="" tests="1" failures="1" skipped="0" errors="0" time="9.496685000000001">
+<testsuite name="practiseauto.spec.js" timestamp="2026-01-21T23:10:43.092Z" hostname="chromium" tests="1" failures="1" skipped="0" time="5.666" errors="0">
+<testcase name="inputbox" classname="practiseauto.spec.js" time="5.666">
+<failure message="practiseauto.spec.js:13:5 inputbox" type="FAILURE">
+<![CDATA[  [chromium] › practiseauto.spec.js:13:5 › inputbox ────────────────────────────────────────────────
+
+    TypeError: page.toHaveTitle is not a function
+
+      13 | test('inputbox', async({page})=>{
+      14 |     await page.goto("https://testautomationpractice.blogspot.com/");
+    > 15 |     await page.toHaveTitle("Automation Testing Practice");
+         |                ^
+      16 |
+      17 | })
+        at C:\Users\kavi\OneDrive\Desktop\pw.test\tests\practiseauto.spec.js:15:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\practiseauto-inputbox-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\practiseauto-inputbox-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\practiseauto-inputbox-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[beforeall
+afterall
+
+[[ATTACHMENT|test-results\practiseauto-inputbox-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\practiseauto-inputbox-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\practiseauto-inputbox-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
